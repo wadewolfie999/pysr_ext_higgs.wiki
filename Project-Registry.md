@@ -14,7 +14,7 @@ This page tracks symbolic expressions selected from PySR classification experime
 LEVEL 1 — RUN REGISTRY
 
 ```
-Run ID:
+Run_ID:
 Date:
 Dataset: <`masses_exclusions.csv`>
 Features: <['mchi1', 'mchipm1']>
@@ -28,7 +28,7 @@ LEVEL 2 — EXPRESSION LEADERBOARD
 
 
 ```
-Expression ID:
+Expression_ID:
 ROC-AUC:
 Complexity: 
 SymPy: <file_url_in_repo>
@@ -39,12 +39,5 @@ PNG: <file_url_in_repo>
 
 
 *This a template, not finalized result. Use `—` for unavailable values.*
-
-## Status Conventions
-
-- **Candidate:** Selected for further inspection or evaluation.
-- **Validated:** Passed the project's documented validation criteria.
-- **Rejected:** Failed a documented criterion.
-- **Superseded:** Retained as historical evidence but replaced for the same experimental purpose.
 
 A higher ROC-AUC alone does not establish that an expression is validated.
