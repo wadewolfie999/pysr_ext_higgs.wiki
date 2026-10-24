@@ -1,11 +1,10 @@
 This page tracks symbolic expressions selected from PySR classification experiments for the Inert Doublet Model (IDM).
 
-Each row represents one symbolic expression. Every record links to its originating run, evaluation results, and three representations of the expression: SymPy, Lambda, and LaTeX.
 
 ### Evaluation Protocol
 
-- **Primary metric:** ROC-AUC.
-- **Evaluation set:** Explicitly identify the dataset split associated with each score.
+- **Primary metric:** ROC-AUC from test split of data 
+- **Evaluation set:** ['exclusion']
 - **Comparability:** Compare scores directly only when their evaluation conditions are compatible.
 - **Reproducibility:** Preserve the originating run and links to the supporting evidence.
 
@@ -17,9 +16,9 @@ LEVEL 1 — RUN REGISTRY
 ```
 Run ID:
 Date:
-Dataset: `masses_exclusions.csv`
-Features: ['mchi1', 'mchipm1']
-Evaluation Set: ['exclusion']
+Dataset: <`masses_exclusions.csv`>
+Features: <['mchi1', 'mchipm1']>
+Evaluation Set: <['exclusion']>
 ```
 
 
