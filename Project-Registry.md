@@ -36,7 +36,7 @@ Complexity:
 SymPy: {file_url_in_repo}
 Lambda: {file_url_in_repo}
 TeX: {file_url_in_repo}
-PNG: {file_url_in_repo}
+PDF: {file_url_in_repo}
 ```
 
 
