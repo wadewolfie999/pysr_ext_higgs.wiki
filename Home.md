@@ -14,7 +14,7 @@ This wiki documents the development, execution, and evaluation of classification
 
 Current workflow for an experiment is:
 
-1. Define the research question and dataset. 
+1. [Define the research question and dataset.]
    - needs work to be definable - its current status quo is fixed on IDM dataset
 2. Configure and execute the PySR search.
    - the **`PySRRegressor()`** function - [Line 46 of `main.py`]
