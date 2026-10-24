@@ -14,26 +14,29 @@ Each row represents one symbolic expression. Every record links to its originati
 
 LEVEL 1 — RUN REGISTRY
 
+```
 Run ID:
 Date:
-Dataset:
-Features:
-Evaluation Set:
-
+Dataset: `masses_exclusions.csv`
+Features: ['mchi1', 'mchipm1']
+Evaluation Set: ['exclusion']
+```
 
 
 ## Level 2 — Expression Leaderboard
 
 LEVEL 2 — EXPRESSION LEADERBOARD
 
+
+```
 Expression ID:
 ROC-AUC:
-Complexity:
-SymPy:
-Lambda:
-TeX:
-PNG:
-
+Complexity: 
+SymPy: <file_url_in_repo>
+Lambda: <file_url_in_repo>
+TeX: <file_url_in_repo>
+PNG: <file_url_in_repo>
+```
 
 
 *This a template, not finalized result. Use `—` for unavailable values.*
