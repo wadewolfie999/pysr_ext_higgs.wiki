@@ -20,7 +20,7 @@ Dataset: <`masses_exclusions.csv`>
 Features: <['mchi1', 'mchipm1']>
 Evaluation Set: <['exclusion']>
 ```
-
+*values encapsulated <>, are mutable values; they might change in future developments.*
 
 ## Level 2 — Expression Leaderboard
 
@@ -31,10 +31,10 @@ LEVEL 2 — EXPRESSION LEADERBOARD
 Expression_ID:
 ROC-AUC:
 Complexity: 
-SymPy: <file_url_in_repo>
-Lambda: <file_url_in_repo>
-TeX: <file_url_in_repo>
-PNG: <file_url_in_repo>
+SymPy: {file_url_in_repo}
+Lambda: {file_url_in_repo}
+TeX: {file_url_in_repo}
+PNG: {file_url_in_repo}
 ```
 
 
