@@ -1,13 +1,15 @@
 This page tracks symbolic expressions selected from PySR classification experiments for the Inert Doublet Model (IDM).
 
 
-### Evaluation Protocol
-
+### Experiment Protocol
+- **Input data:** fixed for now, `masses_exclusions.csv`
+- **Scope Features:** fixed for now, ['mchi1', 'mchipm1']
 - **Primary metric:** ROC-AUC from test split of data 
+  - I was using the ROC-AUC scored from 'total' split of the data (i.e. the whole input data);
+    - Then, while browsing optimized methods, i found out i should use 'val' split!
+    - But because my input data is small (~12k), i transferred to 'test' split, since it was close the mean of four auc recorded.
+    - I will put a link, writing this bug of mine, in detail.
 - **Evaluation set:** ['exclusion']
-- **Comparability:** Compare scores directly only when their evaluation conditions are compatible.
-- **Reproducibility:** Preserve the originating run and links to the supporting evidence.
-
 
 ## Level 1 — Run Registry
 
@@ -18,7 +20,7 @@ Run_ID:
 Date:
 Dataset: <`masses_exclusions.csv`>
 Features: <['mchi1', 'mchipm1']>
-Evaluation Set: <['exclusion']>
+Evaluation Set: ['exclusion']
 ```
 *values encapsulated <>, are mutable values; they might change in future developments.*
 
