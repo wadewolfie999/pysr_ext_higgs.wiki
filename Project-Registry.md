@@ -1,7 +1,3 @@
-
-
-# Leaderboard
-
 This page tracks symbolic expressions selected from PySR classification experiments for the Inert Doublet Model (IDM).
 
 Each row represents one symbolic expression. Every record links to its originating run, evaluation results, and three representations of the expression: SymPy, Lambda, and LaTeX.
