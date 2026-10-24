@@ -31,8 +31,9 @@ LEVEL 2 — EXPRESSION LEADERBOARD
 
 ```
 Expression_ID:
-ROC-AUC:
 Complexity: 
+Loss:
+ROC-AUC:
 SymPy: {file_url_in_repo}
 Lambda: {file_url_in_repo}
 TeX: {file_url_in_repo}
