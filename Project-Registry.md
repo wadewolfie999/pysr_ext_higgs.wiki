@@ -8,23 +8,23 @@
 
 | Expression | Complexity | Loss | Recorded test AUC |
 |---|---:|---:|---:|
-| [TEMP_4_0141](#temp_4_0141) | 141 | 0.0781385913308636 | 0.9635796010086283 |
-| [TEMP_19_044](#temp_19_044) | 44 | 0.0825036511819801 | 0.9635315710928521 |
-| [TEMP_5_059](#temp_5_059) | 59 | 0.0786298387687911 | 0.9631669358138987 |
-| [TEMP_12_064](#temp_12_064) | 64 | 0.0857304931533565 | 0.962907672288944 |
-| [TEMP_2_070](#temp_2_070) | 70 | 0.0792349968744776 | 0.9618010238213678 |
-| [TEMP_17_052](#temp_17_052) | 52 | 0.0796802568232809 | 0.9613378782049553 |
-| [TEMP_3_065](#temp_3_065) | 65 | 0.0821458387191495 | 0.9608727721838173 |
-| [TEMP_11_071](#temp_11_071) | 71 | 0.0876339711619138 | 0.9604326613229301 |
-| [TEMP_15_068](#temp_15_068) | 68 | 0.0824209249713451 | 0.9598210150485568 |
-| [TEMP_16_079](#temp_16_079) | 79 | 0.0804398467206262 | 0.9596210537665502 |
-| [TEMP_13_068](#temp_13_068) | 68 | 0.0832458771554274 | 0.957847867692285 |
-| [TEMP_18_064](#temp_18_064) | 64 | 0.087507877929393 | 0.9555610555799245 |
-| [TEMP_7_082](#temp_7_082) | 82 | 0.0883229018843609 | 0.9531149605836124 |
-| [TEMP_1_0202](#temp_1_0202) | 202 | 0.0890910802704311 | 0.9526199583904097 |
-| [TEMP_14_044](#temp_14_044) | 44 | 0.0903690572943183 | 0.9516814146280499 |
-| [TEMP_10_0479](#temp_10_0479) | 479 | 0.1027698262892726 | 0.9354335802626452 |
-| [TEMP_6_0138](#temp_6_0138) | 138 | 0.1359070364827088 | 0.8768483553429607 |
+| [TEMP_4_0141](#user-content-temp_4_0141) | 141 | 0.0781385913308636 | 0.9635796010086283 |
+| [TEMP_19_044](#user-content-temp_19_044) | 44 | 0.0825036511819801 | 0.9635315710928521 |
+| [TEMP_5_059](#user-content-temp_5_059) | 59 | 0.0786298387687911 | 0.9631669358138987 |
+| [TEMP_12_064](#user-content-temp_12_064) | 64 | 0.0857304931533565 | 0.962907672288944 |
+| [TEMP_2_070](#user-content-temp_2_070) | 70 | 0.0792349968744776 | 0.9618010238213678 |
+| [TEMP_17_052](#user-content-temp_17_052) | 52 | 0.0796802568232809 | 0.9613378782049553 |
+| [TEMP_3_065](#user-content-temp_3_065) | 65 | 0.0821458387191495 | 0.9608727721838173 |
+| [TEMP_11_071](#user-content-temp_11_071) | 71 | 0.0876339711619138 | 0.9604326613229301 |
+| [TEMP_15_068](#user-content-temp_15_068) | 68 | 0.0824209249713451 | 0.9598210150485568 |
+| [TEMP_16_079](#user-content-temp_16_079) | 79 | 0.0804398467206262 | 0.9596210537665502 |
+| [TEMP_13_068](#user-content-temp_13_068) | 68 | 0.0832458771554274 | 0.957847867692285 |
+| [TEMP_18_064](#user-content-temp_18_064) | 64 | 0.087507877929393 | 0.9555610555799245 |
+| [TEMP_7_082](#user-content-temp_7_082) | 82 | 0.0883229018843609 | 0.9531149605836124 |
+| [TEMP_1_0202](#user-content-temp_1_0202) | 202 | 0.0890910802704311 | 0.9526199583904097 |
+| [TEMP_14_044](#user-content-temp_14_044) | 44 | 0.0903690572943183 | 0.9516814146280499 |
+| [TEMP_10_0479](#user-content-temp_10_0479) | 479 | 0.1027698262892726 | 0.9354335802626452 |
+| [TEMP_6_0138](#user-content-temp_6_0138) | 138 | 0.1359070364827088 | 0.8768483553429607 |
 
 The inspected v5.3.0 pipeline ranks candidate expressions by `test_auc`; that score is part of selection and is not an untouched final-test estimate. Total AUC is descriptive. Saved validation-subset figures reuse one fixed expression across six subsets, with no refitting. The SD band is not a confidence interval. Figure labels remain as recorded; other full-precision split AUCs are not supplied by this logger.
 
@@ -1400,4 +1400,4 @@ This records the progression of the author's choices. It does not establish that
 
 [Back to Home](https://github.com/wadewolfie999/pysr_ext_higgs/wiki/)
 
-<sub>Page version 0.2.1 · HP batch snapshot 0.1.0 · Historical snapshot 0.1.0 · Reviewed 2026-10-25.</sub>
+<sub>Page version 0.2.2 · HP batch snapshot 0.1.0 · Historical snapshot 0.1.0 · Reviewed 2026-10-25.</sub>
