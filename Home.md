@@ -7,7 +7,7 @@ This wiki documents the development, execution, and evaluation of classification
 ## Getting Started
 
 - **Local setup and execution:** Follow the [repository README](https://github.com/wadewolfie999/pysr_ext_higgs#readme) to prepare your environment and start working on the project.
-- **Experiment results:** Visit the [[Leaderboard]] to compare recorded runs and their outcomes.
+- **Experiment results:** Visit the [[Project Registry]] to compare recorded runs and their outcomes.
 - **Experiment documentation:** Use this wiki to record configurations, observations, limitations, and decisions that should remain accessible beyond an individual experiment.
 
 ## Research Workflow
